@@ -8,7 +8,13 @@
       integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="/src/main.css" />
+    <link
+      href="
+      https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="/src/main.css" />
     <link
       rel="icon"
       type="image/svg+xml"
@@ -20,29 +26,51 @@
   </head>
   <body>
     <header>
-      <nav class="header-nav container">
-        <button type="button" class="modal-btn">
-        </button>
-        <svg class="header-logo" width="39" height="56">
-          <use href="./public/sprite.svg#icon-logo"></use>
-        </svg>
-        <ul class="header-nav-list">
-          <li class="header-nav-item">
-            <svg class="header-nav-icon" width="18" heigth="22">
-              <use href="./public/sprite.svg#icon-shop"></use>
+      <nav class="container header-nav">
+        <div class="header-nav-wrapper">
+          <button
+            type="button"
+            class="modal-btn">
+            <span class="line-btn-modal"></span>
+            <span class="line-btn-modal"></span>
+            <span class="line-btn-modal"></span>
+            <span class="line-btn-modal"></span>
+          </button>
+          <a href="./index.html">
+            <svg
+              class="header-logo"
+              width="39"
+              height="56">
+              <use href="./public/sprite.svg#icon-logo"></use>
             </svg>
-          </li>
-          <li class="header-nav-item">
-            <svg class="header-nav-icon" width="18" heigth="22">
-              <use href="./public/sprite.svg#icon-person"></use>
-            </svg>
-          </li>
-          <li class="header-nav-item">
-            <svg class="header-nav-icon" width="18" heigth="22">
-              <use href="./public/sprite.svg#icon-search"></use>
-            </svg>
-          </li>
-        </ul>
+          </a>
+          <ul class="header-nav-list">
+            <li class="header-nav-item">
+              <svg
+                class="header-nav-icon"
+                width="18"
+                height="22">
+                <use href="./public/sprite.svg#icon-shop"></use>
+              </svg>
+            </li>
+            <li class="header-nav-item">
+              <svg
+                class="header-nav-icon"
+                width="18"
+                height="22">
+                <use href="./public/sprite.svg#icon-person"></use>
+              </svg>
+            </li>
+            <li class="header-nav-item">
+              <svg
+                class="header-nav-icon"
+                width="18"
+                height="22">
+                <use href="./public/sprite.svg#icon-search"></use>
+              </svg>
+            </li>
+          </ul>
+        </div>
       </nav>
     </header>
     <main></main>
