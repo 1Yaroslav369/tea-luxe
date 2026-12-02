@@ -41,13 +41,16 @@
         <div class="header-nav-wrapper">
           <button
             type="button"
-            class="modal-btn">
+            class="modal-btn"
+            aria-label="open modal">
             <span class="line-btn-modal"></span>
             <span class="line-btn-modal"></span>
             <span class="line-btn-modal"></span>
             <span class="line-btn-modal"></span>
           </button>
-          <a href="./index.html">
+          <a
+            href="./index.html"
+            aria-label="home">
             <svg
               class="header-logo"
               width="39"
@@ -84,10 +87,78 @@
         </div>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <section class="hero container">
+        <h1 class="hero-title">
+          A cup of tea is a moment of calm in the chaos of life
+        </h1>
+        <p class="hero-text">
+          Wide selection of high-quality teas from all over the world, carefully
+          curated by tea experts.
+        </p>
+      </section>
+
+      <section class="choose-tea container">
+        <p class="quote">
+          "Tea is not just a drink, it's a way of life and a way to connect with
+          our loved ones."
+        </p>
+        <h2 class="choose-tea-title">Explore our Collections</h2>
+        <div class="choose-tea-wrapper">
+          <ul class="choose-tea-list">
+            <li class="choose-tea-item">
+              <img
+                class="tea-img img1"
+                width="208"
+                height="208"
+                src="./src/assets/black.png"
+                alt="Black Tea" />
+                <h3 class="tea-name">Black</h3>
+            </li>
+            <li class="choose-tea-item">
+              <img
+                class="tea-img img2"
+                width="208"
+                height="208"
+                src="./src/assets/green.png"
+                alt="Green Tea" />
+                <h3 class="tea-name">Green</h3>
+            </li>
+            <li class="choose-tea-item">
+              <img
+                class="tea-img img3"
+                width="208"
+                height="208"
+                src="./src/assets/white.png"
+                alt="White Tea" />
+                <h3 class="tea-name">White</h3>
+            </li>
+            <li class="choose-tea-item">
+              <img
+                class="tea-img img4"
+                width="208" 
+                height="208"
+                src="./src/assets/oolong.png"
+                alt="Oolong Tea" />
+                <h3 class="tea-name">Oolong</h3>
+            </li>
+            <li class="choose-tea-item">
+              <img
+                class="tea-img img5 "
+                width="208"
+                height="208"
+                src="./src/assets/pu-erh.png"
+                alt="Pu-erh Tea" />
+              <h3 class="tea-name">Pu-erh</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
     <script
       type="module"
       src="/src/main.js"
       defer></script>
   </body>
 </html>
+ 
